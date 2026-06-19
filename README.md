@@ -161,4 +161,4 @@ The build script recreates it fresh each run.
 ## Faster build for tighter takes
 
 The build takes ~2.5 minutes. To halve it, open scripts/fake-build.sh and
-change each `sleep 30` to `sleep 15` (build becomes ~75 seconds).
+change each `sleep 30` to `sleep 15` (build becomes ~75 seconds)..
